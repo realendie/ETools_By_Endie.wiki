@@ -1,5 +1,3 @@
-# Installation
-
 Installing ETools is a very easy task. All you must do is run the following command:
 
 ```
